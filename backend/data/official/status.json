@@ -9,70 +9,70 @@
     },
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 5354774,
+      "bytes": 5372562,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-11-30T12:36:30.847Z",
-      "lastSuccessAt": "2026-11-30T12:36:30.847Z",
+      "lastAttemptAt": "2026-12-01T00:34:30.008Z",
+      "lastSuccessAt": "2026-12-01T00:34:30.008Z",
       "lastError": null,
-      "latestDate": "2026-11-29",
-      "lastRawFile": "raw/taichung_retail/2026-11-30/2026-11-30T123630847Z-3858eb2957a3.json",
+      "latestDate": "2026-11-30",
+      "lastRawFile": "raw/taichung_retail/2026-12-01/2026-12-01T003430008Z-413d44ba92fc.json",
       "lastCounts": {
-        "rows": 4476,
-        "parsed": 77935,
-        "inWindow": 12855,
-        "inserted": 0,
+        "rows": 4491,
+        "parsed": 78175,
+        "inWindow": 13076,
+        "inserted": 450,
         "changed": 0,
-        "unchanged": 12855,
-        "updated": 12855
+        "unchanged": 12626,
+        "updated": 12626
       },
-      "newData": false,
-      "lastNewDataAt": "2026-11-30T00:26:09.276Z"
+      "newData": true,
+      "lastNewDataAt": "2026-12-01T00:34:30.008Z"
     }
   },
   "moa_veg": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2140600,
+      "bytes": 1900053,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-11-30T12:36:40.527Z",
-      "lastSuccessAt": "2026-11-30T12:36:40.527Z",
+      "lastAttemptAt": "2026-12-01T00:34:42.303Z",
+      "lastSuccessAt": "2026-12-01T00:34:42.303Z",
       "lastError": null,
-      "latestDate": "2026-11-30",
-      "lastRawFile": "raw/moa_veg/2026-11-30/2026-11-30T123640527Z-c5d793ff5032.json",
+      "latestDate": "2026-12-01",
+      "lastRawFile": "raw/moa_veg/2026-12-01/2026-12-01T003442303Z-22325469bd6d.json",
       "lastCounts": {
-        "rows": 9571,
-        "parsed": 1144,
-        "inWindow": 1144,
-        "inserted": 0,
-        "changed": 0,
-        "unchanged": 1144,
-        "updated": 1144
+        "rows": 8494,
+        "parsed": 1029,
+        "inWindow": 1029,
+        "inserted": 106,
+        "changed": 2,
+        "unchanged": 921,
+        "updated": 923
       },
-      "newData": false,
-      "lastNewDataAt": "2026-11-30T06:54:49.233Z"
+      "newData": true,
+      "lastNewDataAt": "2026-12-01T00:34:42.303Z"
     }
   },
   "moa_fish": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2474159,
+      "bytes": 2473940,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-11-30T12:36:51.022Z",
-      "lastSuccessAt": "2026-11-30T12:36:51.022Z",
+      "lastAttemptAt": "2026-12-01T00:34:53.800Z",
+      "lastSuccessAt": "2026-12-01T00:34:53.800Z",
       "lastError": null,
-      "latestDate": "2026-11-28",
-      "lastRawFile": "raw/moa_fish/2026-11-30/2026-11-30T123651022Z-4ac48813ce4e.json",
+      "latestDate": "2026-12-01",
+      "lastRawFile": "raw/moa_fish/2026-12-01/2026-12-01T003453800Z-e6e8297bab2b.json",
       "lastCounts": {
         "rows": 9999,
-        "parsed": 934,
-        "inWindow": 934,
-        "inserted": 0,
+        "parsed": 930,
+        "inWindow": 930,
+        "inserted": 43,
         "changed": 0,
-        "unchanged": 934,
-        "updated": 934
+        "unchanged": 887,
+        "updated": 887
       },
-      "newData": false,
-      "lastNewDataAt": "2026-11-28T00:28:56.466Z"
+      "newData": true,
+      "lastNewDataAt": "2026-12-01T00:34:53.800Z"
     }
   },
   "moa_hog": {
@@ -80,19 +80,19 @@
       "httpStatus": 200,
       "bytes": 15719526,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-11-30T12:37:05.683Z",
-      "lastSuccessAt": "2026-11-30T12:37:05.683Z",
+      "lastAttemptAt": "2026-12-01T00:35:16.746Z",
+      "lastSuccessAt": "2026-12-01T00:35:16.746Z",
       "lastError": null,
       "latestDate": "2026-11-28",
-      "lastRawFile": "raw/moa_hog/2026-11-30/2026-11-30T123705683Z-ab98bd7589f3.json",
+      "lastRawFile": "raw/moa_hog/2026-12-01/2026-12-01T003516746Z-ab98bd7589f3.json",
       "lastCounts": {
         "rows": 9999,
         "parsed": 37082,
-        "inWindow": 3489,
+        "inWindow": 3415,
         "inserted": 0,
         "changed": 0,
-        "unchanged": 3489,
-        "updated": 3489
+        "unchanged": 3415,
+        "updated": 3415
       },
       "newData": false,
       "lastNewDataAt": "2026-11-30T06:55:06.060Z"
@@ -103,21 +103,21 @@
       "httpStatus": 200,
       "bytes": 1503942,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-11-30T12:37:51.636Z",
-      "lastSuccessAt": "2026-11-30T12:37:51.636Z",
+      "lastAttemptAt": "2026-12-01T00:36:03.217Z",
+      "lastSuccessAt": "2026-12-01T00:36:03.217Z",
       "lastError": null,
       "latestDate": "2026-11-29",
-      "lastRawFile": "raw/moa_poultry/2026-11-30/2026-11-30T123751636Z-672867485ae4.json",
+      "lastRawFile": "raw/moa_poultry/2026-12-01/2026-12-01T003603217Z-672867485ae4.json",
       "lastCounts": {
         "rows": 5920,
         "parsed": 17375,
-        "inWindow": 177,
-        "inserted": 9,
+        "inWindow": 174,
+        "inserted": 0,
         "changed": 0,
-        "unchanged": 168,
-        "updated": 168
+        "unchanged": 174,
+        "updated": 174
       },
-      "newData": true,
+      "newData": false,
       "lastNewDataAt": "2026-11-30T12:37:51.636Z"
     }
   }
