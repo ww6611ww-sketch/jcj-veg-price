@@ -1,24 +1,24 @@
 {
   "market": "清水第一市場",
   "item": "cauliflower",
-  "date": "2026-11-30",
-  "rawFile": "raw/taichung_retail/2026-12-01/2026-12-01T133615969Z-413d44ba92fc.json",
+  "date": "2026-12-01",
+  "rawFile": "raw/taichung_retail/2026-12-02/2026-12-02T011621529Z-9b5e44cca13a.json",
   "raw": {
     "市場名稱": "清水第一市場",
-    "訪價日期": "20261130",
+    "訪價日期": "20261201",
     "花椰菜": "38"
   },
   "stored": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "price": 38,
     "rawUnit": "元/斤",
-    "fetchedAt": "2026-12-01T00:34:30.008Z",
+    "fetchedAt": "2026-12-02T01:16:21.529Z",
     "via": "scheduled",
-    "rawFile": "raw/taichung_retail/2026-12-01/2026-12-01T003430008Z-413d44ba92fc.json"
+    "rawFile": "raw/taichung_retail/2026-12-02/2026-12-02T011621529Z-9b5e44cca13a.json"
   },
   "appData": {
     "元每台斤": 38,
     "元每公斤": 63.33,
-    "資料日": "2026-11-30"
+    "資料日": "2026-12-01"
   }
 }

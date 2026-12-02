@@ -9,47 +9,47 @@
     },
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 5372562,
+      "bytes": 5377376,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-01T13:36:15.969Z",
-      "lastSuccessAt": "2026-12-01T13:36:15.969Z",
+      "lastAttemptAt": "2026-12-02T01:16:21.529Z",
+      "lastSuccessAt": "2026-12-02T01:16:21.529Z",
       "lastError": null,
-      "latestDate": "2026-11-30",
-      "lastRawFile": "raw/taichung_retail/2026-12-01/2026-12-01T133615969Z-413d44ba92fc.json",
+      "latestDate": "2026-12-01",
+      "lastRawFile": "raw/taichung_retail/2026-12-02/2026-12-02T011621529Z-9b5e44cca13a.json",
       "lastCounts": {
-        "rows": 4491,
-        "parsed": 78175,
-        "inWindow": 13076,
-        "inserted": 0,
+        "rows": 4495,
+        "parsed": 78247,
+        "inWindow": 13144,
+        "inserted": 297,
         "changed": 0,
-        "unchanged": 13076,
-        "updated": 13076
+        "unchanged": 12847,
+        "updated": 12847
       },
-      "newData": false,
-      "lastNewDataAt": "2026-12-01T00:34:30.008Z"
+      "newData": true,
+      "lastNewDataAt": "2026-12-02T01:16:21.529Z"
     }
   },
   "moa_veg": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2183074,
+      "bytes": 2020141,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-01T13:36:25.033Z",
-      "lastSuccessAt": "2026-12-01T13:36:25.033Z",
+      "lastAttemptAt": "2026-12-02T01:16:38.965Z",
+      "lastSuccessAt": "2026-12-02T01:16:38.965Z",
       "lastError": null,
-      "latestDate": "2026-12-01",
-      "lastRawFile": "raw/moa_veg/2026-12-01/2026-12-01T133625033Z-b4725f7e6cd7.json",
+      "latestDate": "2026-12-02",
+      "lastRawFile": "raw/moa_veg/2026-12-02/2026-12-02T011638965Z-7c4fd860c503.json",
       "lastCounts": {
-        "rows": 9762,
-        "parsed": 1179,
-        "inWindow": 1179,
-        "inserted": 13,
+        "rows": 9029,
+        "parsed": 1085,
+        "inWindow": 1085,
+        "inserted": 124,
         "changed": 0,
-        "unchanged": 1166,
-        "updated": 1166
+        "unchanged": 961,
+        "updated": 961
       },
       "newData": true,
-      "lastNewDataAt": "2026-12-01T13:36:25.033Z"
+      "lastNewDataAt": "2026-12-02T01:16:38.965Z"
     }
   },
   "moa_fish": {
@@ -57,9 +57,9 @@
       "httpStatus": 200,
       "bytes": 2474245,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-01T13:36:40.596Z",
+      "lastAttemptAt": "2026-12-02T01:17:51.209Z",
       "lastSuccessAt": "2026-12-01T13:36:40.596Z",
-      "lastError": null,
+      "lastError": "抓取失敗：The operation was aborted due to timeout",
       "latestDate": "2026-12-01",
       "lastRawFile": "raw/moa_fish/2026-12-01/2026-12-01T133640596Z-df052e3c97e2.json",
       "lastCounts": {
@@ -80,9 +80,9 @@
       "httpStatus": 200,
       "bytes": 15719549,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-01T13:36:54.054Z",
+      "lastAttemptAt": "2026-12-02T01:19:21.211Z",
       "lastSuccessAt": "2026-12-01T13:36:54.054Z",
-      "lastError": null,
+      "lastError": "抓取失敗：The operation was aborted due to timeout",
       "latestDate": "2026-12-01",
       "lastRawFile": "raw/moa_hog/2026-12-01/2026-12-01T133654054Z-c103faa8a948.json",
       "lastCounts": {
@@ -103,19 +103,19 @@
       "httpStatus": 200,
       "bytes": 1504198,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-01T13:37:28.209Z",
-      "lastSuccessAt": "2026-12-01T13:37:28.209Z",
+      "lastAttemptAt": "2026-12-02T01:20:51.211Z",
+      "lastSuccessAt": "2026-12-02T01:20:51.211Z",
       "lastError": null,
       "latestDate": "2026-11-30",
-      "lastRawFile": "raw/moa_poultry/2026-12-01/2026-12-01T133728209Z-8441422331f2.json",
+      "lastRawFile": "raw/moa_poultry/2026-12-02/2026-12-02T012051211Z-8441422331f2.json",
       "lastCounts": {
         "rows": 5921,
         "parsed": 17378,
-        "inWindow": 177,
+        "inWindow": 174,
         "inserted": 0,
         "changed": 0,
-        "unchanged": 177,
-        "updated": 177
+        "unchanged": 174,
+        "updated": 174
       },
       "newData": false,
       "lastNewDataAt": "2026-12-01T07:50:49.678Z"
