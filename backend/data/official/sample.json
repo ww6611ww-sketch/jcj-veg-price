@@ -2,12 +2,9 @@
   "market": "清水第一市場",
   "item": "cauliflower",
   "date": "2026-12-07",
-  "rawFile": "raw/taichung_retail/2026-12-08/2026-12-08T002922324Z-373b42808d46.json",
-  "raw": {
-    "市場名稱": "清水第一市場",
-    "訪價日期": "20261207",
-    "花椰菜": "38"
-  },
+  "rawFile": null,
+  "rawNote": "原始檔 raw/taichung_retail/2026-12-08/2026-12-08T002922324Z-373b42808d46.json 不在本機（存於該次執行的 artifact）",
+  "raw": null,
   "stored": {
     "date": "2026-12-07",
     "price": 38,
