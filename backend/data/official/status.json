@@ -11,7 +11,7 @@
       "httpStatus": null,
       "bytes": 5376120,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-09T07:54:26.909Z",
+      "lastAttemptAt": "2026-12-10T01:43:34.950Z",
       "lastSuccessAt": "2026-12-08T00:29:22.324Z",
       "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: newdatacenter.taichung.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-07",
@@ -31,12 +31,12 @@
   },
   "moa_veg": {
     "scheduled": {
-      "httpStatus": 200,
+      "httpStatus": null,
       "bytes": 2145584,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-09T07:54:37.450Z",
+      "lastAttemptAt": "2026-12-10T01:43:45.480Z",
       "lastSuccessAt": "2026-12-09T07:54:37.450Z",
-      "lastError": null,
+      "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-09",
       "lastRawFile": "raw/moa_veg/2026-12-09/2026-12-09T075437450Z-b0887d321a19.json",
       "lastCounts": {
@@ -54,12 +54,12 @@
   },
   "moa_fish": {
     "scheduled": {
-      "httpStatus": 200,
+      "httpStatus": null,
       "bytes": 2475101,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-09T07:54:48.224Z",
+      "lastAttemptAt": "2026-12-10T01:43:55.975Z",
       "lastSuccessAt": "2026-12-09T07:54:48.224Z",
-      "lastError": null,
+      "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-09",
       "lastRawFile": "raw/moa_fish/2026-12-09/2026-12-09T075448224Z-31feb27a67d1.json",
       "lastCounts": {
@@ -77,12 +77,12 @@
   },
   "moa_hog": {
     "scheduled": {
-      "httpStatus": 200,
+      "httpStatus": null,
       "bytes": 15719491,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-09T07:55:02.389Z",
+      "lastAttemptAt": "2026-12-10T01:44:06.473Z",
       "lastSuccessAt": "2026-12-09T07:55:02.389Z",
-      "lastError": null,
+      "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-08",
       "lastRawFile": "raw/moa_hog/2026-12-09/2026-12-09T075502389Z-722167859e37.json",
       "lastCounts": {
@@ -100,12 +100,12 @@
   },
   "moa_poultry": {
     "scheduled": {
-      "httpStatus": 200,
+      "httpStatus": null,
       "bytes": 1506246,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-09T07:56:06.520Z",
+      "lastAttemptAt": "2026-12-10T01:44:16.969Z",
       "lastSuccessAt": "2026-12-09T07:56:06.520Z",
-      "lastError": null,
+      "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-08",
       "lastRawFile": "raw/moa_poultry/2026-12-09/2026-12-09T075606520Z-38d2af9e4350.json",
       "lastCounts": {
