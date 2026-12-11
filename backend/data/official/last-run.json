@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-10T21:19:21.008Z",
+  "runAt": "2026-12-11T12:18:42.053Z",
   "trigger": "schedule",
   "taipeiDate": "2026-12-11",
   "keepFrom": "2026-10-13",
@@ -51,5 +51,5 @@
       "error": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）"
     }
   ],
-  "pruned": 276
+  "pruned": 0
 }
