@@ -1,8 +1,8 @@
 {
-  "runAt": "2026-12-11T12:18:42.053Z",
+  "runAt": "2026-12-12T12:28:22.341Z",
   "trigger": "schedule",
-  "taipeiDate": "2026-12-11",
-  "keepFrom": "2026-10-13",
+  "taipeiDate": "2026-12-12",
+  "keepFrom": "2026-10-14",
   "sources": [
     {
       "id": "taichung_retail",
@@ -16,7 +16,7 @@
     {
       "id": "moa_veg",
       "name": "農產品（蔬菜）批發交易行情",
-      "url": "https://data.moa.gov.tw/Service/OpenData/FromM/FarmTransData.aspx?StartDate=115.12.05&EndDate=115.12.11&TcType=N04",
+      "url": "https://data.moa.gov.tw/Service/OpenData/FromM/FarmTransData.aspx?StartDate=115.12.06&EndDate=115.12.12&TcType=N04",
       "http": null,
       "bytes": null,
       "ok": false,
@@ -51,5 +51,5 @@
       "error": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: data.moa.gov.tw:443, timeout: 10000ms)）"
     }
   ],
-  "pruned": 0
+  "pruned": 304
 }
