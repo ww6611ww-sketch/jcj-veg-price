@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-18T16:54:58.933Z",
+  "runAt": "2026-12-19T02:37:55.046Z",
   "trigger": "schedule",
   "taipeiDate": "2026-12-19",
   "keepFrom": "2026-10-21",
@@ -18,58 +18,58 @@
       "name": "農產品（蔬菜）批發交易行情",
       "url": "https://data.moa.gov.tw/Service/OpenData/FromM/FarmTransData.aspx?StartDate=115.12.13&EndDate=115.12.19&TcType=N04",
       "http": 200,
-      "bytes": 1719316,
+      "bytes": 1907690,
       "ok": true,
       "pages": [
-        7694
+        8538
       ],
       "contentType": "application/json; charset=utf-8",
-      "rows": 7694,
-      "parsed": 851,
-      "inWindow": 851,
-      "inserted": 0,
+      "rows": 8538,
+      "parsed": 951,
+      "inWindow": 951,
+      "inserted": 100,
       "changed": 0,
       "unchanged": 851,
       "latestBefore": "2026-12-18",
-      "latestInFile": "2026-12-18",
-      "latestAfter": "2026-12-18",
-      "newData": false,
+      "latestInFile": "2026-12-19",
+      "latestAfter": "2026-12-19",
+      "newData": true,
       "excluded": 0,
       "flaggedGroups": 1,
-      "rawFile": "raw/moa_veg/2026-12-18/2026-12-18T165509473Z-e2a899b4eaaa.json",
+      "rawFile": "raw/moa_veg/2026-12-19/2026-12-19T023805586Z-a7c7ccd9f104.json",
       "duplicatesMerged": 0,
       "duplicateExamples": [],
       "unmappedMarkets": [],
-      "verdict": "抓取成功，來源沒有新資料"
+      "verdict": "有新訪價：最新日 2026-12-18 → 2026-12-19"
     },
     {
       "id": "moa_fish",
       "name": "漁產品批發交易行情",
       "url": "https://data.moa.gov.tw/Service/OpenData/FromM/AquaticTransData.aspx",
       "http": 200,
-      "bytes": 2476101,
+      "bytes": 2476100,
       "ok": true,
       "contentType": "application/json; charset=utf-8",
       "rows": 9999,
-      "parsed": 880,
-      "inWindow": 880,
-      "inserted": 0,
+      "parsed": 885,
+      "inWindow": 885,
+      "inserted": 54,
       "changed": 0,
-      "unchanged": 880,
+      "unchanged": 831,
       "latestBefore": "2026-12-18",
-      "latestInFile": "2026-12-18",
-      "latestAfter": "2026-12-18",
-      "newData": false,
+      "latestInFile": "2026-12-19",
+      "latestAfter": "2026-12-19",
+      "newData": true,
       "excluded": 0,
       "flaggedGroups": 2,
-      "rawFile": "raw/moa_fish/2026-12-18/2026-12-18T165514950Z-34b60280bee9.json",
+      "rawFile": "raw/moa_fish/2026-12-19/2026-12-19T023813105Z-7c517b77fc1b.json",
       "duplicatesMerged": 0,
       "duplicateExamples": [],
       "unmappedMarkets": [
         "新港",
         "澎湖"
       ],
-      "verdict": "抓取成功，來源沒有新資料"
+      "verdict": "有新訪價：最新日 2026-12-18 → 2026-12-19"
     },
     {
       "id": "moa_hog",
@@ -91,7 +91,7 @@
       "newData": false,
       "excluded": 0,
       "flaggedGroups": 0,
-      "rawFile": "raw/moa_hog/2026-12-18/2026-12-18T165527680Z-9e321df9f17a.json",
+      "rawFile": "raw/moa_hog/2026-12-19/2026-12-19T023820908Z-9e321df9f17a.json",
       "duplicatesMerged": 0,
       "duplicateExamples": [],
       "unmappedMarkets": [
@@ -119,12 +119,12 @@
       "newData": false,
       "excluded": 0,
       "flaggedGroups": 0,
-      "rawFile": "raw/moa_poultry/2026-12-18/2026-12-18T165615506Z-096dea53515d.json",
+      "rawFile": "raw/moa_poultry/2026-12-19/2026-12-19T023851040Z-096dea53515d.json",
       "duplicatesMerged": 0,
       "duplicateExamples": [],
       "unmappedMarkets": [],
       "verdict": "抓取成功，來源沒有新資料"
     }
   ],
-  "pruned": 303
+  "pruned": 0
 }
