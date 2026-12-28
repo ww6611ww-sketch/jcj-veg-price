@@ -11,7 +11,7 @@
       "httpStatus": null,
       "bytes": 5376120,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-28T03:15:54.155Z",
+      "lastAttemptAt": "2026-12-28T14:48:44.624Z",
       "lastSuccessAt": "2026-12-08T00:29:22.324Z",
       "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: newdatacenter.taichung.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-07",
@@ -31,12 +31,12 @@
   },
   "moa_veg": {
     "scheduled": {
-      "httpStatus": 200,
+      "httpStatus": null,
       "bytes": 2389611,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-28T03:16:04.687Z",
+      "lastAttemptAt": "2026-12-28T14:48:55.243Z",
       "lastSuccessAt": "2026-12-28T03:16:04.687Z",
-      "lastError": null,
+      "lastError": "抓取失敗：The operation was aborted due to timeout",
       "latestDate": "2026-12-28",
       "lastRawFile": "raw/moa_veg/2026-12-28/2026-12-28T031604687Z-a2572b669a43.json",
       "lastCounts": {
@@ -55,47 +55,47 @@
   "moa_fish": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2477837,
+      "bytes": 2477851,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-28T03:16:21.347Z",
-      "lastSuccessAt": "2026-12-28T03:16:21.347Z",
+      "lastAttemptAt": "2026-12-28T14:50:25.245Z",
+      "lastSuccessAt": "2026-12-28T14:50:25.245Z",
       "lastError": null,
       "latestDate": "2026-12-27",
-      "lastRawFile": "raw/moa_fish/2026-12-28/2026-12-28T031621347Z-d3f1265d1462.json",
+      "lastRawFile": "raw/moa_fish/2026-12-28/2026-12-28T145025245Z-e17ee20ed785.json",
       "lastCounts": {
         "rows": 9999,
         "parsed": 967,
         "inWindow": 967,
-        "inserted": 489,
+        "inserted": 0,
         "changed": 0,
-        "unchanged": 478,
-        "updated": 478
+        "unchanged": 967,
+        "updated": 967
       },
-      "newData": true,
+      "newData": false,
       "lastNewDataAt": "2026-12-28T03:16:21.347Z"
     }
   },
   "moa_hog": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 15718736,
+      "bytes": 15718713,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-28T03:16:37.396Z",
-      "lastSuccessAt": "2026-12-28T03:16:37.396Z",
+      "lastAttemptAt": "2026-12-28T14:50:39.956Z",
+      "lastSuccessAt": "2026-12-28T14:50:39.956Z",
       "lastError": null,
-      "latestDate": "2026-12-26",
-      "lastRawFile": "raw/moa_hog/2026-12-28/2026-12-28T031637396Z-88a6006db0da.json",
+      "latestDate": "2026-12-28",
+      "lastRawFile": "raw/moa_hog/2026-12-28/2026-12-28T145039956Z-3933a61e7f20.json",
       "lastCounts": {
         "rows": 9999,
-        "parsed": 37063,
-        "inWindow": 3505,
-        "inserted": 360,
+        "parsed": 37061,
+        "inWindow": 3507,
+        "inserted": 2,
         "changed": 0,
-        "unchanged": 3145,
-        "updated": 3145
+        "unchanged": 3505,
+        "updated": 3505
       },
       "newData": true,
-      "lastNewDataAt": "2026-12-28T03:16:37.396Z"
+      "lastNewDataAt": "2026-12-28T14:50:39.956Z"
     }
   },
   "moa_poultry": {
@@ -103,21 +103,21 @@
       "httpStatus": 200,
       "bytes": 1500697,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-28T03:17:18.164Z",
-      "lastSuccessAt": "2026-12-28T03:17:18.164Z",
+      "lastAttemptAt": "2026-12-28T14:51:24.467Z",
+      "lastSuccessAt": "2026-12-28T14:51:24.467Z",
       "lastError": null,
       "latestDate": "2026-12-27",
-      "lastRawFile": "raw/moa_poultry/2026-12-28/2026-12-28T031718164Z-7d086dadde83.json",
+      "lastRawFile": "raw/moa_poultry/2026-12-28/2026-12-28T145124467Z-7d086dadde83.json",
       "lastCounts": {
         "rows": 5907,
         "parsed": 17462,
         "inWindow": 177,
-        "inserted": 21,
+        "inserted": 0,
         "changed": 0,
-        "unchanged": 156,
-        "updated": 156
+        "unchanged": 177,
+        "updated": 177
       },
-      "newData": true,
+      "newData": false,
       "lastNewDataAt": "2026-12-28T03:17:18.164Z"
     }
   }
