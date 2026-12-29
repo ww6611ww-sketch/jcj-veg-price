@@ -11,7 +11,7 @@
       "httpStatus": null,
       "bytes": 5376120,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-29T04:55:36.652Z",
+      "lastAttemptAt": "2026-12-29T13:56:07.178Z",
       "lastSuccessAt": "2026-12-08T00:29:22.324Z",
       "lastError": "抓取失敗：fetch failed（UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: newdatacenter.taichung.gov.tw:443, timeout: 10000ms)）",
       "latestDate": "2026-12-07",
@@ -32,47 +32,47 @@
   "moa_veg": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2369762,
+      "bytes": 2381617,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-29T04:55:47.193Z",
-      "lastSuccessAt": "2026-12-29T04:55:47.193Z",
+      "lastAttemptAt": "2026-12-29T13:56:17.792Z",
+      "lastSuccessAt": "2026-12-29T13:56:17.792Z",
       "lastError": null,
       "latestDate": "2026-12-29",
-      "lastRawFile": "raw/moa_veg/2026-12-29/2026-12-29T045547193Z-8668250b6d0f.json",
+      "lastRawFile": "raw/moa_veg/2026-12-29/2026-12-29T135617792Z-62a579f7ed89.json",
       "lastCounts": {
-        "rows": 10603,
-        "parsed": 1164,
-        "inWindow": 1164,
-        "inserted": 193,
+        "rows": 10657,
+        "parsed": 1174,
+        "inWindow": 1174,
+        "inserted": 10,
         "changed": 0,
-        "unchanged": 971,
-        "updated": 971
+        "unchanged": 1164,
+        "updated": 1164
       },
       "newData": true,
-      "lastNewDataAt": "2026-12-29T04:55:47.193Z"
+      "lastNewDataAt": "2026-12-29T13:56:17.792Z"
     }
   },
   "moa_fish": {
     "scheduled": {
       "httpStatus": 200,
-      "bytes": 2477915,
+      "bytes": 2477876,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-29T04:55:57.466Z",
-      "lastSuccessAt": "2026-12-29T04:55:57.466Z",
+      "lastAttemptAt": "2026-12-29T13:56:34.844Z",
+      "lastSuccessAt": "2026-12-29T13:56:34.844Z",
       "lastError": null,
       "latestDate": "2026-12-29",
-      "lastRawFile": "raw/moa_fish/2026-12-29/2026-12-29T045557466Z-74ed5bda2fc1.json",
+      "lastRawFile": "raw/moa_fish/2026-12-29/2026-12-29T135634844Z-8b472da31918.json",
       "lastCounts": {
         "rows": 9999,
-        "parsed": 1000,
-        "inWindow": 1000,
-        "inserted": 85,
+        "parsed": 975,
+        "inWindow": 975,
+        "inserted": 5,
         "changed": 0,
-        "unchanged": 915,
-        "updated": 915
+        "unchanged": 970,
+        "updated": 970
       },
       "newData": true,
-      "lastNewDataAt": "2026-12-29T04:55:57.466Z"
+      "lastNewDataAt": "2026-12-29T13:56:34.844Z"
     }
   },
   "moa_hog": {
@@ -80,21 +80,21 @@
       "httpStatus": 200,
       "bytes": 15718777,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-29T04:56:10.612Z",
-      "lastSuccessAt": "2026-12-29T04:56:10.612Z",
+      "lastAttemptAt": "2026-12-29T13:56:54.237Z",
+      "lastSuccessAt": "2026-12-29T13:56:54.237Z",
       "lastError": null,
       "latestDate": "2026-12-28",
-      "lastRawFile": "raw/moa_hog/2026-12-29/2026-12-29T045610612Z-0862099ee24f.json",
+      "lastRawFile": "raw/moa_hog/2026-12-29/2026-12-29T135654237Z-0862099ee24f.json",
       "lastCounts": {
         "rows": 9999,
         "parsed": 37065,
         "inWindow": 3497,
-        "inserted": 65,
+        "inserted": 0,
         "changed": 0,
-        "unchanged": 3432,
-        "updated": 3432
+        "unchanged": 3497,
+        "updated": 3497
       },
-      "newData": true,
+      "newData": false,
       "lastNewDataAt": "2026-12-29T04:56:10.612Z"
     }
   },
@@ -103,21 +103,21 @@
       "httpStatus": 200,
       "bytes": 1500953,
       "trigger": "schedule",
-      "lastAttemptAt": "2026-12-29T04:56:55.635Z",
-      "lastSuccessAt": "2026-12-29T04:56:55.635Z",
+      "lastAttemptAt": "2026-12-29T13:57:37.290Z",
+      "lastSuccessAt": "2026-12-29T13:57:37.290Z",
       "lastError": null,
       "latestDate": "2026-12-28",
-      "lastRawFile": "raw/moa_poultry/2026-12-29/2026-12-29T045655635Z-6ea5c9229294.json",
+      "lastRawFile": "raw/moa_poultry/2026-12-29/2026-12-29T135737290Z-6ea5c9229294.json",
       "lastCounts": {
         "rows": 5908,
         "parsed": 17465,
         "inWindow": 177,
-        "inserted": 3,
+        "inserted": 0,
         "changed": 0,
-        "unchanged": 174,
-        "updated": 174
+        "unchanged": 177,
+        "updated": 177
       },
-      "newData": true,
+      "newData": false,
       "lastNewDataAt": "2026-12-29T04:56:55.635Z"
     }
   }
